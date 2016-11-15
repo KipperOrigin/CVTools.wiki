@@ -1,2 +1,2 @@
-<p align="center"><h1>Welcome to the SimpleNBT wiki!</h1>
+<p align="center"><h3>Welcome to the SimpleNBT wiki!</h3>
 </p>
