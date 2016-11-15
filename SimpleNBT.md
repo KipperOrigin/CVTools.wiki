@@ -2,8 +2,11 @@
 </p>
 <table>
   <tr>
-    <th>Banner</th>
-    <th>Book</th>
+    <th colspan="2">Commands</th>
+  </tr>
+  <tr>
+    <td>Banner</td>
+    <td>Book</td>
   </tr>
   <tr>
     <td>Firework</td>
