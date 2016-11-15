@@ -1,6 +1,6 @@
 <p align="center" style="font-size:60px;color:blue">Welcome to the SimpleNBT wiki!
 </p>
-<table>
+<table width=100%>
   <tr>
     <th colspan="2">Commands</th>
   </tr>
