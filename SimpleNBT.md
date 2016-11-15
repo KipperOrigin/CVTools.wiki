@@ -1,6 +1,5 @@
-<p align="center" style="font-size:60px;color:blue">Welcome to the SimpleNBT wiki!
-</p>
-<table width=100%>
+<p align="center">Welcome to the SimpleNBT wiki!
+<table>
   <tr>
     <th colspan="2">Commands</th>
   </tr>
@@ -17,3 +16,4 @@
     <td>Skull</td>
   </tr>
 </table>
+</p>
