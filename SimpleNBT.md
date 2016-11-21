@@ -1,19 +1,31 @@
 <p align="center">Welcome to the SimpleNBT wiki!
 <table>
   <tr>
-    <th colspan="2">Commands</th>
+    <th colspan="2">**Commands**</th>
   </tr>
   <tr>
-    <td>Banner</td>
-    <td>Book</td>
+    <td>**Armor**</td>
+    <td>**Banner**</td>
   </tr>
   <tr>
-    <td>Firework</td>
-    <td>Item</td>
+    <td>**Block**</td>
+    <td>**Book**</td>
   </tr>
   <tr>
-    <td>Potion</td>
-    <td>Skull</td>
+    <td>**Firework**</td>
+    <td>**Entity**</td>
+  </tr>
+  <tr>
+    <td>**Item**</td>
+    <td>**Mob**</td>
+  </tr>
+  <tr>
+    <td>**Player**</td>
+    <td>**Potion**</td>
+  </tr>
+  <tr>
+    <td>**Skull**</td>
+    <td></td>
   </tr>
 </table>
 </p>
