@@ -1,5 +1,7 @@
 <p align="center">Welcome to the SimpleNBT wiki!
 <table>
+  <col width="50%">
+  <col width="50%">
   <tr>
     <th colspan="2">Commands</th>
   </tr>
