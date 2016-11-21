@@ -14,7 +14,7 @@ Example: /snbt item name (name)
 
 Example: /snbt item {name:}
 
-**Greater/Less Than** `<Greather/Less Than are flags?`
+**Greater/Less Than** `<Greather/Less Than are flags>`
 
 Eample: /snbt mob `<glow>`
 
