@@ -1,14 +1,23 @@
 # Commands
 Commands are simple once you get the hand of them but might be a bit confusing to start with. Commands consist of Base Parameters, Parameters, and Flags. Base Parameters have an order, however they are not effected by Parameters or Flags.
 ## Signs (Brackets,Parenthesis,Braces,Greater/Lessthan)
+
 **Paranthesis**
+
 (Parenthesis are required base and normal parameters)
+
 Example: /snbt item name (name)
+
 **Brackets**
+
 **Braces**
+
 {Braces are optional parameters}
+
 Example: /snbt item {name:}
+
 **Greater/Less Than**
+
 <Greater/Less Than are flags>
 
 # Variables Guide (_Text in italics are the aforementioned variable_)
