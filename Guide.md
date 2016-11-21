@@ -2,23 +2,19 @@
 Commands are simple once you get the hand of them but might be a bit confusing to start with. Commands consist of Base Parameters, Parameters, and Flags. Base Parameters have an order, however they are not effected by Parameters or Flags.
 ## Signs (Brackets,Parenthesis,Braces,Greater/Lessthan)
 
-**Paranthesis**
-
-(Parenthesis are required base and normal parameters)
-
+**Paranthesis**</br>
+(Parenthesis are required base and normal parameters)</br>
 Example: /snbt item name (name)
 
 **Brackets**
 
-**Braces**
-
-{Braces are optional parameters}
-
+**Braces**</br>
+{Braces are optional parameters}</br>
 Example: /snbt item {name:}
 
-**Greater/Less Than**
-
-<Greater/Less Than are flags>
+**Greater/Less Than**</br>
+<Greater/Less Than are flags></br>
+Eample: /snbt mob <glow>
 
 # Variables Guide (_Text in italics are the aforementioned variable_)
 **Commands** Commands are the base part of a command that are required, and cannot be changed. For example _/snbt item name_ <name>. Would be the command while <name> would be the variable.
