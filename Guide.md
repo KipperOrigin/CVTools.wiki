@@ -14,10 +14,9 @@ Example: /snbt item name (name)
 
 Example: /snbt item {name:}
 
-**Greater/Less Than**
-_<Greater/Less Than are flags>_
+**Greater/Less Than** `<Greather/Less Than are flags?`
 
-Eample: /snbt mob <glow>
+Eample: /snbt mob `<glow>`
 
 # Variables Guide (_Text in italics are the aforementioned variable_)
 **Commands** Commands are the base part of a command that are required, and cannot be changed. For example _/snbt item name_ <name>. Would be the command while <name> would be the variable.
