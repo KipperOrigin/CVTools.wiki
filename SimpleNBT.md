@@ -2,7 +2,7 @@
 
 |      |        |      |
 |:----:|:------:|:----:|
-|Armor |Banner  |Block |
+|Armor |[https://github.com/KipperOrigin/CVTools/wiki/Banner](Banner)|Block |
 |Book  |Firework|Entity|
 |Item  |Mob     |Player|
 |Potion|Skull   |      |
