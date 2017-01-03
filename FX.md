@@ -1,1 +1,3 @@
-Test 123
+# Effect Creation (/fx effect create)
+
+/fx effect create
