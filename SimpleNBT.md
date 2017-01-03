@@ -1,10 +1,8 @@
-<p align="center">Welcome to the SimpleNBT wiki!<p>
+<h1 align=center>Commands</h1>
 
-### Commands
-|:------:|:----:|
-|Armor   |Banner|
-|Block   |Book  |
-|Firework|Entity|
-|Item    |Mob   |
-|Player  |Potion|
-|Skull   |      |
+|      |        |      |
+|:----:|:------:|:----:|
+|Armor |Banner  |Block |
+|Book  |Firework|Entity|
+|Item  |Mob     |Player|
+|Potion|Skull   |      |
