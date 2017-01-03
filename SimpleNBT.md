@@ -1,4 +1,14 @@
 <p align="center">Welcome to the SimpleNBT wiki!
+|Commands|
+|:------:|:----:|
+|Armor   |Banner|
+|Block   |Book  |
+|Firework|Entity|
+|Item    |Mob   |
+|Player  |Potion|
+|Skull|         |
+
+
 <table>
   <tr>
     <th colspan="2">Commands</th>
